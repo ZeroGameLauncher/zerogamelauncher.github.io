@@ -94,12 +94,20 @@ footer { border-top: 1px solid var(--zero-line); color: var(--zero-soft); font-s
       <li><b>Start Steam for games that need it</b><span>An option for Windows, off by default. Steam starts in the tray and runs the game, so its saves, online features and controller layouts work. If Steam was closed before, it closes again after the game.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/99153930">9915393</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/3bbc6d21">3bbc6d2</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/ba177cd5">ba177cd</a></small></li>
       <li><b>Launch delay</b><span>Wait some seconds before a game starts, for all games or a single one.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/6e151e10">6e151e1</a></small></li>
       <li><b><code>.bat</code> and <code>.cmd</code> scripts before and after a game</b><span>Windows starts batch files only through its command prompt, and Zero now does that.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/c6bd6ff4">c6bd6ff</a></small></li>
+      <li><b>Zero waits for the real game</b><span>On Windows, a game runs as long as a program from its folder runs, or anything that its link or script started. Settings programs and launchers in between are no problem.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/5d525c41">5d525c4</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/595222d8">595222d</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/c1dae63a">c1dae63</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/1389731b">1389731</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/a6c2a070">a6c2a07</a></small></li>
+      <li><b>Microsoft Store and Ubisoft games are followed</b><span>Zero finds out where they are when you add their link or shortcut.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/fdb3d876">fdb3d87</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/4d34347b">4d34347</a></small></li>
+      <li><b>Games open in front</b><span>Also when a store or a launcher starts them.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/595222d8">595222d</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/29b43a79">29b43a7</a></small></li>
+      <li><b>Black screen before and after games</b><span>An option for Windows, off by default. It hides the desktop while a game starts and when it ends.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/b87aaad6">b87aaad</a></small></li>
+      <li><b>Do not track running games</b><span>An option for Windows, off by default. Zero then only starts games. It does not count playtime or come back by itself.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/1389731b">1389731</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/a33fcef1">a33fcef</a></small></li>
     </ul>
     <h3>Library and stores</h3>
     <ul>
       <li><b>Free games</b><span>A list of what Epic, GOG, Humble and Steam give away right now. Notifications are optional, and the sidebar shows how many are new.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/e180f8c7">e180f8c</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/e1bc8931">e1bc893</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/7ba62a8f">7ba62a8</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/508629e9">508629e</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/ed93fb26">ed93fb2</a></small></li>
       <li><b>itch.io collections</b><span>Choose which ones are shown in the library.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/a5a193a8">a5a193a</a></small></li>
       <li><b>Recently played fills the row</b><span>As many games as fit the width. The setting for their number is gone.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/3cd01748">3cd0174</a></small></li>
+      <li><b>Free games of every store</b><span>Also those of itch.io. You can filter them by store.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/96a943f1">96a943f</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/e3b4bb5a">e3b4bb5</a></small></li>
+      <li><b>Free loot</b><span>Outfits, keys for DLC and more, in a tab next to the free games.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/61762b7d">61762b7</a></small></li>
+      <li><b>Refresh all games</b><span>In the advanced settings. Zero finds Steam and Ubisoft games that were moved, and lists the games that are missing. "Refresh location" in the menu of a game does it for one.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/1498beb4">1498beb</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/75d412bc">75d412b</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/9f17a432">9f17a43</a></small></li>
     </ul>
     <h3>Controller and console mode</h3>
     <ul>
@@ -107,6 +115,9 @@ footer { border-top: 1px solid var(--zero-line); color: var(--zero-soft); font-s
       <li><b>L3 and R3 in console mode</b><span>L3 shows only installed games, R3 changes the sorting.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/183e1818">183e181</a></small></li>
       <li><b>Controller battery</b><span>At the top left of console mode.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/1edacf87">1edacf8</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/6f5bf40e">6f5bf40</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/50a71958">50a7195</a></small></li>
       <li><b>Remember console mode</b><span>Zero starts in it if it was open when you quit.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/1edacf87">1edacf8</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/941ed812">941ed81</a></small></li>
+      <li><b>A starts a game, Y opens its page</b><span>In the library. B closes the menu of a game page first.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/0d79a19b">0d79a19</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/38509ac7">38509ac</a></small></li>
+      <li><b>LB goes to the top, RB opens the filters</b><span>In the library. The controller also returns to the last game.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/2f27e626">2f27e62</a></small></li>
+      <li><b>Pages turn faster</b><span>While you hold LT or RT.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/81102cff">81102cf</a></small></li>
     </ul>
     <h3>Look</h3>
     <ul>
@@ -131,6 +142,7 @@ footer { border-top: 1px solid var(--zero-line); color: var(--zero-soft); font-s
       <li><b>Steam says why a game did not start</b><span>Before, nothing was shown.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/ff75b2dd">ff75b2d</a></small></li>
       <li><b>The screen stays on until the last game ends</b><span>With two games running, it could turn off as soon as the first one ended.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/e52acb85">e52acb8</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/6f4fa776">6f4fa77</a></small></li>
       <li><b>The taskbar animation stops once the game runs</b><span>It used to move for as long as you played.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/13570bf5">13570bf</a></small></li>
+      <li><b>The window comes back from the tray after a game</b><span>With "Minimize to tray while playing", Heroic stayed in the tray.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/08c69820">08c6982</a></small></li>
     </ul>
     <h3>Playtime and achievements</h3>
     <ul>
@@ -208,6 +220,7 @@ footer { border-top: 1px solid var(--zero-line); color: var(--zero-soft); font-s
       <li><b>A clear message when Epic cannot be reached</b><span>Instead of an unreadable error.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/2957f88b">2957f88</a></small></li>
       <li><b>"Clear cache" empties the store pages too</b><span>Each store is also limited to 50 MB.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/02ced038">02ced03</a></small></li>
       <li><b>Old pictures are removed</b><span>Those not seen for 60 days.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/2957f88b">2957f88</a></small></li>
+      <li><b>Own names and covers stay</b><span>A store that updated a game showed its own again.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/63e6f65a">63e6f65</a></small></li>
     </ul>
     <h3>Controller</h3>
     <ul>
@@ -294,7 +307,7 @@ footer { border-top: 1px solid var(--zero-line); color: var(--zero-soft); font-s
   <section class="band" id="commits">
     <h2>Every commit</h2>
     <details>
-      <summary>All 329 commits, oldest first</summary>
+      <summary>All 439 commits, oldest first</summary>
       <ul>
         <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/888c00fe">888c00f</a> Replace with a portable native Windows launcher</li>
         <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/6899369b">6899369</a> Revert "Replace with a portable native Windows launcher"</li>
@@ -625,6 +638,116 @@ footer { border-top: 1px solid var(--zero-line); color: var(--zero-soft); font-s
         <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/86bdef10">86bdef1</a> Update texts in all languages</li>
         <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/df535016">df53501</a> Humble updates keep saves and the old game if they fail, Epic details per system, no lost Steam progress</li>
         <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/864a9189">864a918</a> Web page: games</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/9415d4e8">9415d4e</a> Changelog page: Humble and Epic fixes</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/01f6041f">01f6041</a> Own daily lists of tool versions and Mac anti-cheat games</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/1b650dee">1b650de</a> The same source always gives the same Zero.exe</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/a77acb9d">a77acb9</a> Readme: shorter start step</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/b9ba384d">b9ba384</a> Build and test both Mac versions on Apple Silicon</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/b3fc0cf9">b3fc0cf</a> Try the newest store programs daily, for the test results only</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/45523811">4552381</a> Keep the store programs of the daily test from leaving files behind</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/55f17980">55f1798</a> Use the new address of the project</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/fa3ab7a2">fa3ab7a</a> Translate all missing texts to German and French</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/1dea2cd1">1dea2cd</a> The website has its own project now</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/496bff60">496bff6</a> Translate the missing texts to ten more languages</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/dbf54799">dbf5479</a> Translate the missing texts to 13 more languages</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/037d7614">037d761</a> Translate the missing texts to six more languages</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/509685e6">509685e</a> Translate the missing texts to Croatian, Bosnian and Slovak</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/f1575dd7">f1575dd</a> Translate the missing texts to Serbian, Basque and Azerbaijani</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/74bcc990">74bcc99</a> Translate the missing texts to the last five languages</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/e992bc90">e992bc9</a> Steam login works when OPENSSL_ia32cap has a bad value</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/dae32c31">dae32c3</a> Automatic updates no longer repeat the same games</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/c80794c3">c80794c</a> Wrap long lines in the logs by default</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/ff8a6e7c">ff8a6e7</a> Failed Steam installs, updates and repairs no longer count as finished</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/a8771d48">a8771d4</a> Steam games without a portrait cover keep the one found instead of looking for it every time</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/07756289">0775628</a> The Mac version is built on Linux every time and tested as soon as GitHub has a free Mac, Apple Silicon only</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/b5490cc7">b5490cc</a> Revert "The Mac version is built on Linux every time and tested as soon as GitHub has a free Mac, Apple Silicon only"</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/385406e8">385406e</a> Build the ARM version for macOS on Linux and test it on a Mac, hide the Intel build</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/06a2c3f1">06a2c3f</a> Build the Intel version for macOS on Linux too, one Mac tests both</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/ba258447">ba25844</a> The Steam Cloud icon is only shown when a sync had an issue</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/5d95a9ea">5d95a9e</a> The last version of Zero no longer stays in the data folder after an update, and uninstalled games leave no .asar files behind</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/d157c8b5">d157c8b</a> Updates are unpacked next to Zero and no longer in the data folder</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/24ceaf85">24ceaf8</a> Settings, name and covers, categories and logs of a game are in one window</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/755ec27d">755ec27</a> The store icon and the menu button of a cover swap places</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/bc499c2f">bc499c2</a> Every game is edited in its settings, its page shows the cover, and Logs and Details left the menu</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/003beb73">003beb7</a> Names of games keep every sign and any length, only their files and folders are cleaned</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/859d4cd0">859d4cd</a> Keep only user data in data, tools have their own folder</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/93eb27c1">93eb27c</a> Test each Mac version on its own kind of Mac</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/87460684">8746068</a> Back and forward keys of keyboards and mice work everywhere</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/1063904b">1063904</a> Sort the data folder, caches and logs are with the tools</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/358bda8b">358bda8</a> Keep the settings of the interface in data</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/57b97617">57b9761</a> Start tests: the covers are not a cache of the browser</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/dc9b3cb5">dc9b3cb</a> Keep the last location and the icon in the folders they belong to</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/4787fe3e">4787fe3</a> Ask at the start whether to import the data of Heroic</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/105c95eb">105c95e</a> The import button says that Zero restarts</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/f8226704">f822670</a> Steam saves go to the folder of Steam on Windows, wait longer for the window of a game</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/db9307f3">db9307f</a> The sidebar says that Zero is being updated, not just that something is downloading</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/99153930">9915393</a> Option to start Steam for the games that need it on Windows</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/3bbc6d21">3bbc6d2</a> Close Steam after the game if it was started for it</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/b1c119ff">b1c119f</a> Steam is really started for the games that need it, and a message says when it is not ready</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/ba177cd5">ba177cd</a> Steam itself starts the games that need it, with their saves and controller layouts</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/bf159351">bf15935</a> Steam games end after a cancelled start, and need Steam even if their program can't be read</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/194eba7a">194eba7</a> Remove the import scripts, the popup imports the data of Heroic</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/da1101e3">da1101e</a> Fixes from the review: Epic outages, download amount, GOG redist log, Hebrew layout, Steam games in the log list</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/44156f90">44156f9</a> Correct the translations: wrong meanings, names, one word per thing</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/42b21e41">42b21e4</a> Remove two needless lines found in the review</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/37fbe0f0">37fbe0f</a> Correct texts in five languages</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/227a191c">227a191</a> Correct texts in Catalan, Czech and German</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/cfcd8c17">cfcd8c1</a> Correct texts in Greek and Spanish</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/f36951dd">f36951d</a> Correct texts in seven more languages</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/417a1b51">417a1b5</a> Correct texts in Hebrew, Croatian, Hungarian, Indonesian and Italian, fix a typo in all languages</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/f9c71a90">f9c71a9</a> Correct texts in Japanese, Korean and Lithuanian</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/04fa2553">04fa255</a> Correct texts in Malayalam, Norwegian and Dutch</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/093d3938">093d393</a> Correct texts in Polish and Portuguese</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/176a25bc">176a25b</a> Correct texts in Romanian and Russian</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/2a1a7edb">2a1a7ed</a> Correct texts in Slovak and Serbian</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/f6f7da4f">f6f7da4</a> Correct texts in Swedish and Turkish</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/70d87019">70d8701</a> Correct texts in Ukrainian and Vietnamese</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/a968c0d4">a968c0d</a> Correct texts in Chinese</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/febfd60e">febfd60</a> Correct texts in Tamil</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/1911350c">1911350</a> Correct placeholders in Indonesian and follow the Spanish text in its test</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/9a0ef215">9a0ef21</a> Publish the Mac versions</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/9e08715e">9e08715</a> The picked launch option also starts with Steam, games are over sooner after a short session</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/0d79a19b">0d79a19</a> In the library, A starts the game and Y opens its page</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/db715017">db71501</a> Wait for the Steam game that its settings start</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/5d525c41">5d525c4</a> A game runs as long as a program from its folder runs</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/2f27e626">2f27e62</a> The controller returns to the last game, L1 goes to the top and R1 opens the filters</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/595222d8">595222d</a> Windows reports what a game starts, and the game opens in front</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/81102cff">81102cf</a> Holding L2 or R2 turns the pages fast</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/76d5fe63">76d5fe6</a> The helper for games is written in C and needs far less memory</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/79f8261d">79f8261</a> Files still in use are tried a little longer when they are removed</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/33ccf635">33ccf63</a> A launcher in a bin folder belongs to the game around it</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/60ecc8c2">60ecc8c</a> The controller hints fit into the bar</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/b4184543">b418454</a> Steam is asked to quit right when the game is over</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/9d6d1b31">9d6d1b3</a> Stacked controller hints keep the height of the bar</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/c1dae63a">c1dae63</a> A game is over when none of its programs runs and Steam was not asked for one</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/29b43a79">29b43a7</a> A game that something else starts comes to the front when its window opens</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/da5b0850">da5b085</a> Starting a game does not open a console window</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/a7613f79">a7613f7</a> Aurelia leaves the saves of games that need Steam to Steam</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/b56dc590">b56dc59</a> Steam says when its game runs and when it can be closed</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/61762b7d">61762b7</a> Free loot has its own tab</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/96a943f1">96a943f</a> Free games of every store are shown, also those of itch.io</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/63e6f65a">63e6f65</a> Own names and covers stay when a store updates its games</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/38509ac7">38509ac</a> Back closes the menu of a game page first</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/fdb3d876">fdb3d87</a> Microsoft Store games are followed, also those of shortcuts and scripts</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/08c69820">08c6982</a> Minimize to tray while playing, and come back from there after the game</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/e3b4bb5a">e3b4bb5</a> Free games and loot can be filtered by store</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/b87aaad6">b87aaad</a> Optional black screen between Zero and a game</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/b9693cbd">b9693cb</a> Programs of Windows do not count as a Microsoft Store game</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/dd8eeb5b">dd8eeb5</a> The black screen is not tested behind the setup of Windows</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/1389731b">1389731</a> Simpler game tracking, and an option to turn it off</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/a33fcef1">a33fcef</a> Say that store helpers and launchers stay open without tracking</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/685e845a">685e845</a> Only console mode is in full screen, also after a game</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/4e290375">4e29037</a> Follow Ubisoft games that are started by their link</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/84ba4e4f">84ba4e4</a> Start links the same way as scripts, without rules for one store</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/4d34347b">4d34347</a> Find the game of a link or shortcut when it is added</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/1498beb4">1498beb</a> Refresh the location of a game, or all games from the settings</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/6a6ab5e6">6a6ab5e</a> The game of a launcher is the one with a window</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/a6c2a070">a6c2a07</a> All that a link starts counts again, as before</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/8ff64cda">8ff64cd</a> README: say where caches and logs are</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/9e98d40a">9e98d40</a> Look up the games of links after the stores were refreshed</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/75d412bc">75d412b</a> List the games that are missing after a refresh</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/9f17a432">9f17a43</a> Only look where games are, without asking the other stores</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/5698a656">5698a65</a> Remove leftovers and simplify what the last review found</li>
       </ul>
     </details>
   </section>
