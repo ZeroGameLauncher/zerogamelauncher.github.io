@@ -99,6 +99,7 @@ footer { border-top: 1px solid var(--zero-line); color: var(--zero-soft); font-s
       <li><b>Games open in front</b><span>Also when a store or a launcher starts them.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/595222d8">595222d</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/29b43a79">29b43a7</a></small></li>
       <li><b>Black screen before and after games</b><span>An option for Windows, off by default. It hides the desktop while a game starts and when it ends.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/b87aaad6">b87aaad</a></small></li>
       <li><b>Do not track running games</b><span>An option for Windows, off by default. Zero then only starts games. It does not count playtime or come back by itself.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/1389731b">1389731</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/a33fcef1">a33fcef</a></small></li>
+      <li><b>EA games, found automatically</b><span>On Windows, the installed games of the EA app are in the library, with covers. Zero needs no login for them. Play starts them through the EA app, and Zero comes back after the game.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/d68a521a">d68a521</a> <a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/9aafd917">9aafd91</a></small></li>
     </ul>
     <h3>Library and stores</h3>
     <ul>
@@ -221,6 +222,7 @@ footer { border-top: 1px solid var(--zero-line); color: var(--zero-soft); font-s
       <li><b>"Clear cache" empties the store pages too</b><span>Each store is also limited to 50 MB.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/02ced038">02ced03</a></small></li>
       <li><b>Old pictures are removed</b><span>Those not seen for 60 days.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/2957f88b">2957f88</a></small></li>
       <li><b>Own names and covers stay</b><span>A store that updated a game showed its own again.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/63e6f65a">63e6f65</a></small></li>
+      <li><b>REDmods can be put in order</b><span>Dragging them in the list did nothing.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/4792d850">4792d85</a></small></li>
     </ul>
     <h3>Controller</h3>
     <ul>
@@ -243,6 +245,8 @@ footer { border-top: 1px solid var(--zero-line); color: var(--zero-soft); font-s
       <li><b>Zoom games in DOSBox on macOS</b><span>They were saved as Linux games.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/8bc4e1f6">8bc4e1f</a></small></li>
       <li><b>Programs found after an install start</b><span>With Proton, Zero looked for them in the wrong folder.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/9dbd1b4a">9dbd1b4</a></small></li>
       <li><b>Winetricks lines appear once</b><span>The install log repeated them.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/9dbd1b4a">9dbd1b4</a></small></li>
+      <li><b>Steam games show how well they run on Linux</b><span>The ratings of ProtonDB and Steam Deck were missing for them.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/c748f53c">c748f53</a></small></li>
+      <li><b>The graphics card is shown on macOS</b><span>The system information left it out.</span><small><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/c748f53c">c748f53</a></small></li>
     </ul>
   </section>
   <section class="band" id="lean">
@@ -307,7 +311,7 @@ footer { border-top: 1px solid var(--zero-line); color: var(--zero-soft); font-s
   <section class="band" id="commits">
     <h2>Every commit</h2>
     <details>
-      <summary>All 439 commits, oldest first</summary>
+      <summary>All 448 commits, oldest first</summary>
       <ul>
         <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/888c00fe">888c00f</a> Replace with a portable native Windows launcher</li>
         <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/6899369b">6899369</a> Revert "Replace with a portable native Windows launcher"</li>
@@ -748,6 +752,15 @@ footer { border-top: 1px solid var(--zero-line); color: var(--zero-soft); font-s
         <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/75d412bc">75d412b</a> List the games that are missing after a refresh</li>
         <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/9f17a432">9f17a43</a> Only look where games are, without asking the other stores</li>
         <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/5698a656">5698a65</a> Remove leftovers and simplify what the last review found</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/5123aeb3">5123aeb</a> Remove the code for Flatpak, AppImage and Snap builds of Zero</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/4792d850">4792d85</a> Fix sorting of the REDmod list and find all Steam settings in the search</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/c748f53c">c748f53</a> Open Steam links with the system on Linux, rate Steam games there, show the graphics card on macOS</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/348d264a">348d264</a> Keep the chosen Wine on older Macs, make copies for DXMT movable, name every graphics card on Windows</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/d68a521a">d68a521</a> Show installed games of the EA app on Windows, and start and follow them</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/9aafd917">9aafd91</a> Read the installed games from the EA app's own list</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/376f2ec0">376f2ec</a> Wait for the list of EA games in the Windows test</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/e452b773">e452b77</a> Build again after a failed upload</li>
+        <li><a href="https://github.com/ZeroGameLauncher/ZeroGameLauncher/commit/74eeb732">74eeb73</a> Test the menu of EA games</li>
       </ul>
     </details>
   </section>
