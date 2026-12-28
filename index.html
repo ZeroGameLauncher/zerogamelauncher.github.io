@@ -240,12 +240,12 @@ nav svg { height: 30px; }
 .bars { display: grid; gap: 34px; }
 .bars p { display: grid; grid-template-columns: 1fr 4.2em 2.8em; gap: 6px 10px; align-items: center; margin-top: 12px; }
 .bars p > span { grid-column: 1 / -1; color: var(--zero-soft); }
-.bars i { grid-column: 1; width: var(--zero-w); height: 38px; background: var(--zero-bar); border-radius: 5px; font-style: normal; font-weight: 700; line-height: 38px; }
-.bars i span { padding: 0 12px; }
+.bars i { container-type: inline-size; grid-column: 1; width: var(--zero-w); height: 38px; background: var(--zero-bar); border-radius: 5px; font-style: normal; font-weight: 700; line-height: 38px; }
+.bars i span { display: block; padding: 0 12px; }
 .bars .z { background: var(--zero-red); color: var(--zero-on-red); }
+@container (max-width: 64px) { .bars i span { padding: 0; text-align: center; } }
 /* Too short for a name inside */
-.bars .short { color: inherit; }
-.bars .short span { margin-left: 100%; }
+@container (max-width: 38px) { .bars i span { padding-left: calc(100cqw + 10px); text-align: left; color: var(--zero-text); } }
 .bars em { text-align: right; color: light-dark(#17692f, #4ade80); font-style: normal; font-weight: 700; }
 .when { display: grid; gap: 18px; }
 .when dt, .list dt { font-weight: 700; }
@@ -331,13 +331,13 @@ button.zero { border: 0; padding: 0; font: inherit; letter-spacing: inherit; cur
       <div class="bars">
         <div>
           <h3>Video memory</h3>
-          <p><span>Minimized</span> <i style="--zero-w:100%"><span>Heroic</span></i> <b>256 MB</b> <i class="z short" style="--zero-w:15.6%"><span>Zero</span></i> <b>40 MB</b> <em>-84%</em></p>
-          <p><span>Tray</span> <i style="--zero-w:100%"><span>Heroic</span></i> <b>221 MB</b> <i class="z short" style="--zero-w:4.1%"><span>Zero</span></i> <b>9 MB</b> <em>-96%</em></p>
+          <p><span>Minimized</span> <i style="--zero-w:100%"><span>Heroic</span></i> <b>256 MB</b> <i class="z" style="--zero-w:15.6%"><span>Zero</span></i> <b>40 MB</b> <em>-84%</em></p>
+          <p><span>Tray</span> <i style="--zero-w:100%"><span>Heroic</span></i> <b>221 MB</b> <i class="z" style="--zero-w:4.1%"><span>Zero</span></i> <b>9 MB</b> <em>-96%</em></p>
         </div>
         <div>
           <h3>Memory</h3>
-          <p><span>Minimized</span> <i style="--zero-w:100%"><span>Heroic</span></i> <b>740 MB</b> <i class="z short" style="--zero-w:15.1%"><span>Zero</span></i> <b>112 MB</b> <em>-85%</em></p>
-          <p><span>Tray</span> <i style="--zero-w:100%"><span>Heroic</span></i> <b>360 MB</b> <i class="z short" style="--zero-w:29.2%"><span>Zero</span></i> <b>105 MB</b> <em>-71%</em></p>
+          <p><span>Minimized</span> <i style="--zero-w:100%"><span>Heroic</span></i> <b>740 MB</b> <i class="z" style="--zero-w:15.1%"><span>Zero</span></i> <b>112 MB</b> <em>-85%</em></p>
+          <p><span>Tray</span> <i style="--zero-w:100%"><span>Heroic</span></i> <b>360 MB</b> <i class="z" style="--zero-w:29.2%"><span>Zero</span></i> <b>105 MB</b> <em>-71%</em></p>
           <p><span>Launcher loaded with library fully loaded</span> <i style="--zero-w:100%"><span>Heroic</span></i> <b>1 GB</b> <i class="z" style="--zero-w:63.0%"><span>Zero</span></i> <b>630 MB</b> <em>-37%</em></p>
         </div>
         <span class="soft">Measured on a library with 1500+ games.</span>
