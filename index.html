@@ -238,11 +238,10 @@ nav svg { height: 30px; }
 .shot img { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 0 0 1px var(--zero-line), 0 30px 80px var(--zero-shade, #000); }
 
 .bars { display: grid; gap: 30px; }
-.bars p { display: grid; grid-template-columns: 4.2em 1fr 12.8em; gap: 10px; align-items: center; margin-top: 8px; }
+.bars p { display: grid; grid-template-columns: 4.2em 1fr 7.8em; gap: 10px; align-items: center; margin-top: 8px; }
 .bars i { width: var(--zero-w); height: 34px; background: var(--zero-bar); border-radius: 5px; }
 .bars p:last-child i { background: var(--zero-red); }
-.bars p span { display: flex; flex-wrap: wrap; column-gap: 0.3em; }
-.bars .tray { white-space: nowrap; }
+.bars p span { display: flex; }
 .bars em { margin-left: auto; color: light-dark(#17692f, #4ade80); font-style: normal; font-weight: 700; }
 .when { display: grid; gap: 18px; }
 .when dt, .list dt { font-weight: 700; }
@@ -271,8 +270,6 @@ footer { border-top: 1px solid var(--zero-line); color: var(--zero-soft); font-s
 footer p { margin-bottom: 8px; }
 [hidden] { display: none; }
 @media (max-width: 760px) {
-  .bars p { grid-template-columns: 4.2em 1fr 7.8em; }
-  .bars .tray { order: 1; }
   .hero > svg { opacity: 0.28; right: -60px; }
   nav a:not(:first-child, :last-child) { display: none; }
   .tree li { grid-template-columns: 26px 1fr; }
@@ -331,12 +328,22 @@ button.zero { border: 0; padding: 0; font: inherit; letter-spacing: inherit; cur
         <div>
           <h3>Video memory - Minimized</h3>
           <p>Heroic <i style="--zero-w:100%"></i> <span><b>256 MB</b></span></p>
-          <p>Zero <i style="--zero-w:15.6%"></i> <span><b>40 MB</b> <b class="tray">- 9MB Tray!</b> <em>-84%</em></span></p>
+          <p>Zero <i style="--zero-w:15.6%"></i> <span><b>40 MB</b> <em>-84%</em></span></p>
+        </div>
+        <div>
+          <h3>Video memory - Tray</h3>
+          <p>Heroic <i style="--zero-w:100%"></i> <span><b>221 MB</b></span></p>
+          <p>Zero <i style="--zero-w:4.1%"></i> <span><b>9 MB</b> <em>-96%</em></span></p>
         </div>
         <div>
           <h3>Memory - Minimized</h3>
           <p>Heroic <i style="--zero-w:100%"></i> <span><b>740 MB</b></span></p>
           <p>Zero <i style="--zero-w:15.1%"></i> <span><b>112 MB</b> <em>-85%</em></span></p>
+        </div>
+        <div>
+          <h3>Memory - Tray</h3>
+          <p>Heroic <i style="--zero-w:100%"></i> <span><b>360 MB</b></span></p>
+          <p>Zero <i style="--zero-w:29.2%"></i> <span><b>105 MB</b> <em>-71%</em></span></p>
         </div>
         <div>
           <h3>Memory - Launcher loaded with library fully loaded</h3>
